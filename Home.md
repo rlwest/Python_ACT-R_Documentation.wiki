@@ -19,14 +19,16 @@ This page acts as the main page to the Python ACT-R documentation wiki. Here is 
   * [Tutorials and Resources](#Tutorials-and-Resources)
 
 #### Python ACT-R System
-Python ACT-R is an implementation of the cognitive architecture ACT-R written in Python by Terrence C. Stewart and Robert L. West at Carleton University, Canada.
+Python ACT-R is an implementation of the cognitive architecture ACT-R written in Python by Terrence C. Stewart and Robert L. West at Carleton University, Canada. It is an agent based system used to run simulations with one or more agents in a virtual environment.
 
-The system runs by a scheduler keeping track of and running events. New events being added to the scheduler and then being executed keep the system running.
+A simulation is written in python using the ccm library and then is run as a python program. A simulation consists of one or more agents with a series of events and productions being executed. A scheduler keeps track of running events while models add events to the scheduler. New events being added to the scheduler and then being executed keep the system running.
 
-Agents add events to the scheduler...keeps the system going...
+ACT-R is implemented through one of the available models in the ccm library.
 
 ##### Everything is an Agent
-An agent is... In Python Running and scheduling events is taken care of by the [Model Class](#) which contains a scheduler.
+A simulation using Python ACT-R runs by calling the run command of an agent. This agent act as the environment which all other agents interact in.
+
+
 
 ##### The Environment
 ##### Running the Environment
