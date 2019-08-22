@@ -30,7 +30,7 @@ Agents in Python ACT-R are represented by the [Model class](#), the base class o
 
 A simulation using Python ACT-R runs by calling the run command of an agent. This agent acts as the environment which all other agents run within and can interact in.
 
-A representation of a real life object, such as a tree can be represented as an agent within the environment. It is possible to also represent a tree as a piece of information stored within an already existing agent as a [buffer](#). The main difference is a tree represented as an individual agent can interact with other agents in the system while the later can not directly do so.
+Representations of a real life object, such as a tree can be represented as an agent within the environment. It is possible to also represent a tree as a piece of information stored within an already existing agent as a [buffer](#). The main difference is a tree represented as an individual agent can interact with other agents in the system while the later can not directly do so.
 
 As an agent or as information within an agent, everything in a Python ACT-R simulation is represented through agents. Even the environment is an agent as it is a Model class instance.
 
