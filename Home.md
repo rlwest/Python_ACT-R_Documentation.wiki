@@ -21,14 +21,18 @@ This page acts as the main page to the Python ACT-R documentation wiki. Here is 
 #### Python ACT-R System
 Python ACT-R is an implementation of the cognitive architecture ACT-R written in Python by Terrence C. Stewart and Robert L. West at Carleton University, Canada. It is an agent based system used to run simulations with one or more agents in a virtual environment.
 
-A simulation is written in python using the ccm library and then is run as a python program. A simulation consists of one or more agents with a series of events and productions being executed. A scheduler keeps track of running events while models add events to the scheduler. New events being added to the scheduler and then being executed keep the system running.
+A simulation is written in python using the ccm library and then is run as a python program. A simulation consists of one or more agents with a series of events and productions being executed. A scheduler keeps track of running events while models add events to the scheduler. New events being added to the scheduler and then being executed by agents keep the system running.
 
 ACT-R is implemented through one of the available models in the ccm library.
 
 ##### Everything is an Agent
-A simulation using Python ACT-R runs by calling the run command of an agent. This agent act as the environment which all other agents interact in.
+Agents in Python ACT-R are represented by the [Model class](#), the base class of all other models in the system, and contains an instance of the scheduler and necessary functions.
 
+A simulation using Python ACT-R runs by calling the run command of an agent. This agent acts as the environment which all other agents run within and can interact in.
 
+A representation of a real life object, such as a tree can be represented as an agent within the environment. It is possible to also represent a tree as a piece of information stored within an already existing agent as a [buffer](#). The main difference is a tree represented as an individual agent can interact with other agents in the system while the later can not directly do so.
+
+As an agent or as information within an agent, everything in a Python ACT-R simulation is represented through agents. Even the environment is an agent as it is a Model class instance.
 
 ##### The Environment
 ##### Running the Environment
