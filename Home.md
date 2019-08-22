@@ -1,4 +1,3 @@
-[All Pages](#)
 ***
 # Python ACT-R
 
