@@ -3,7 +3,7 @@
 
 Welcome to the Python_ACT-R_Documentation wiki!
 
-This page acts as the main page to the Python ACT-R documentation wiki. Here is a brief overview of the Python ACT-R system and components. Included in this page is also a general overview of how models are programed by the cognitive modeler.
+This page acts as the main page to the Python ACT-R documentation wiki. Here is a brief overview of the Python ACT-R system and components. Included in this page is also a general overview of how models are programmed.
 
 ###### Page Sections
 * [Python ACT-R System](#python-aCT-R-system)
