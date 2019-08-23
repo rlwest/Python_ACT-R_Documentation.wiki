@@ -3,7 +3,7 @@
 
 Welcome to the Python_ACT-R_Documentation wiki!
 
-This page acts as the main page to the Python ACT-R documentation wiki. Here is a brief overview of the Python ACT-R system and components. Included in this page is also a general overview of how models are programmed.
+This page acts as the main page to the Python ACT-R documentation wiki. Here is a brief overview of the Python ACT-R system and components. Included in this page is also a general overview and examples of how models are programmed.
 
 ###### Page Sections
 * [Python ACT-R System](#python-aCT-R-system)
@@ -11,6 +11,7 @@ This page acts as the main page to the Python ACT-R documentation wiki. Here is 
   * [The Environment](#The-Environment)
   * [Running the Environment](#Running-the-Environment)
   * [Model Hierarchy](#Model-Hierarchy)
+  * [Model Inheritance](#Model-Inheritance)
   * [Modules, Buffers, and Productions](#Modules-Buffers-and-Productions)
 * [Using Python ACT-R](#Using-Python-ACT-R)
   * [It's not really Python but it is](#It's-not-really-Python-but-it-is)
@@ -64,4 +65,6 @@ Note that the class name for the environment does not need to be a specific name
 ##### Running the Environment
 An environment with agents is needed to run a simulation. A simulation starts when the environment is run using its run() command.
 ##### Model Hierarchy
+##### Model Inheritance
+As stated earlier, the Model class is the base class of agents in Python ACT-R.
 ##### Modules, Buffers, and Productions
