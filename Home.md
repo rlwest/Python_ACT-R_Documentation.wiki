@@ -36,7 +36,7 @@ Representations of a real life object, such as a tree can be represented as an a
 As an agent or as information within an agent, everything in a Python ACT-R simulation is represented through agents. Even the environment is an agent as it is a Model class instance.
 
 ##### The Environment
-The environment is a class which inherits from the Model class and is what runs the simulation. This class is where you can add all of the objects needed in a simulation as class attributes in either the class declaration or using the "." operator with an environment instance. The attributes added must be a Model class or one of the other Model classes in the ccm library.
+The environment is a class which the user writes. It inherits from the Model class and is used to run a simulation. The environment class is where you can add all of the objects needed in a simulation as class attributes in either the class declaration or using the "." operator with an environment instance. The attributes added must be a Model class or one of the other Model classes in the ccm library.
 
 ex:
   ```python
@@ -63,8 +63,36 @@ An empty environment can also be created using *pass* to be populated with agent
 Note that the class name for the environment does not need to be a specific name. You may name your environment 'Park' if your simulation is simulating an agent in a park, allowing for good program readability.
 
 ##### Running the Environment
-An environment with agents is needed to run a simulation. A simulation starts when the environment is run using its run() command.
+An environment with agents is needed to run a simulation. A simulation starts when the environment is run using its run() command. When the environment is run events can occur and productions can fire.
+
+When a model is run, this includes the environment, the agent checks if it is converted and if it isn't it calls its convert function. So, upon running the environment there is some initial setup that occurs before the simulation really starts. A copy of the environment's scheduler is given to each agent in it and a
+
 ##### Model Hierarchy
+The structure of agents are organized in a tree-like hierarchy, where the “root”, the top of the hierarchy, is the environment. Any model object within a class (is an instance to that class) is a child of that class. For example, any modules of an agent are children of that agent, and modules can access or alter parameters of the agent by accessing their parents.
+
+An agent can alter its environment or check specific values of its contents by looking through its parent hierarchy.
+
+The scheduler of a model is also copied from the parents scheduler (singleton design) and so all agents have access to the same scheduler instance.
+
 ##### Model Inheritance
-As stated earlier, the Model class is the base class of agents in Python ACT-R.
+As stated earlier, the Model class is the base class of agents in Python ACT-R. All types of agents must inherit from the Model class as it's bas class.
+
+There are main 3 types of agents:
+  1. Model (Base model)
+  2. Production System
+  3. ACTR
+
+###### Model:
+Is the base agent class for everything running in the system. The environment is a Model instance
+
+###### ProductionSystem:
+A Model with productions
+- Handles the firing of it’s own productions
+- Takes care of converting functions into productions
+
+###### ACTR:
+Is the
+- Has a production system
+- Contains cognitive features of ACTR resulting in an agent under the ACT-R cognitive theory
+
 ##### Modules, Buffers, and Productions
