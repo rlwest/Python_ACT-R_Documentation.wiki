@@ -52,7 +52,7 @@ ex:
   env.ham = ccm.Model(isa='ham',location='on_counter')
   ```
 
-An empty environment can also be created using pass, and then can be populated with agents later:
+An empty environment can also be created using *pass* to be populated with agents later:
   ```python
   class Environment(Model):
     pass
