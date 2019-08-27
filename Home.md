@@ -75,14 +75,14 @@ When a model is run, this includes the environment, the agent checks if it is co
 Executing a python script with an environment instance calling its run() in main command is an example of a way to start a simulation using Python ACT-R.
 
 #### Model Hierarchy
-There is a parent child hierarchy used to organize all of the agents in Python ACT-R program. The top most parent, the “root”, is the environment. Any Model instance within another Model instance is a child of the Model instance it belongs to. Children of an model can access or alter parameters of the agent by accessing their parents. Children of a model can be accessed through a Model's get_children() function.
+There is a parent child hierarchy used to organize all of the agents in Python ACT-R program. The top most parent, the “root”, is the environment. Any Model instance within another Model instance is a child of the Model instance it is in. For example, a tree in the environment would be a child of the environment and conversely the environment would be a parent of the environment. Children of an model can access or alter parameters of the agent by accessing their parents. Children of a model can be accessed through a Model's get_children() function.
 
 An agent can alter its environment or check specific values of its contents by looking through its parent/child hierarchy.
 
-The scheduler of a model is copied from the parents scheduler (singleton design) resulting in all agents having running off of the same Scheduler instance.
+The scheduler of a model is copied from the parents scheduler (singleton design) resulting in all agents using the same Scheduler instance.
 
 #### Model Inheritance
-As stated earlier, the Model class is the base class of agents in Python ACT-R. All types of agents must inherit from the Model class as it's bas class.
+As stated earlier, the Model class is the base class of agents in Python ACT-R. All types of agents must inherit from the Model class as it's base class.
 
 There are main 3 types of agents:
   1. Model (Base model)
@@ -103,3 +103,60 @@ Is the
 - Contains cognitive features of ACTR resulting in an agent under the ACT-R cognitive theory
 
 #### Modules, Buffers, and Productions
+Models, Buffers, and Productions are all a main features but each one are used in different ways. Productions and Buffers are both classes pre programmed and to be used by the cognitive modeler. However, Modules are a bit different as they are not a class already pre-programmed but are specific way to use the Model class.
+
+##### Modules
+##### Buffers
+##### Productions
+...Default parameter values of the function are treated. Default values and parameters are treated as slot:value pairs where the parameter name is slot and the defaults are the values.
+
+#### Using Python ACT-R
+This section will be a collection of examples on how core features are implemented in Python ACT-R.
+
+#### It's not really Python but it is
+The way you would program using Python ACT-R is different then you would typically program with Python, but still uses Python syntax and features.
+
+For example, to write a production is to write a function but in a particular way with specific classes. This is because functions are disassembled in a particular way (essentially compiled) before they become productions automatically by specific classes. Knowing when, where, and why to use python in different ways than usual when programming a simulation with Python ACT-R will allow you to use it more effectively.
+
+#### The Basics
+
+Ex:
+```python
+import ccm
+
+class Environment(ccm.Model):
+  # Adding objects in environment class as class attributes
+  bread  = ccm.Model(isa='bread',location='on_counter')
+  cheese = ccm.Model(isa='cheese',location='on_counter')
+
+class Agent(ccm.ACTR):
+  focus = ccm.buffer()
+
+  def __init__():
+    focus.set("example")
+  def example_production(focus="example"):
+
+
+env = Environment()
+env.agent = Agent()
+env.run()
+```
+
+###### Agent
+* Models
+  * The Model class is mainly used when coding a basic agent without productions and/or modules because productions are not required for either.
+  * Modules can't be used with Production systems as their functions typically need to be executed for the agent to perform an action on demand.
+  * An agent has access to its self and can perform internal changes through function in its Module, which can't be done if the functions are turned into Productions.
+
+* ProductionSystem
+  * A ProductionSystem is used when
+
+* ACTR
+
+###### Modules
+###### Buffers
+###### Productions
+
+#### Using Modules and Buffers
+Modules and Buffers are ways to move information around or
+#### Tutorials and Resources
