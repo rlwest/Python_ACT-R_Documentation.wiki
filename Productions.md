@@ -45,7 +45,7 @@ Before an agent can be run in a simulation it's class instance must be converted
 
 Second, method wrapped functions are converted into productions by a ProductionSystem.
 ***
-Source code: ccm/production.py
+*Source code: ccm/production.py*
 #### Production Class
 
 The Production class is designed to be fired (execute code) when specific conditions are met. It contains functions for pattern matching the current context with a production, information about matching conditions, and an executable function.
