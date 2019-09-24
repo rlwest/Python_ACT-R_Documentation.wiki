@@ -7,7 +7,7 @@ This page acts as the main page to the Python ACT-R documentation wiki. Here is 
 
 ###### Page Sections
 * [Python ACT-R System](#python-aCT-R-system)
-  * [Everything is an Agent](#Everything-is-an-Agent)
+  * [Simulation Structure](#Simulation-Structure)
   * [The Environment](#The-Environment)
   * [Running the Environment](#Running-the-Environment)
   * [Model Hierarchy](#Model-Hierarchy)
@@ -26,14 +26,14 @@ A simulation is written in python using the ccm library and then is run as a pyt
 
 ACT-R is implemented through one of the available models in the ccm library.
 
-#### Everything is an Agent
-Agents in Python ACT-R are represented by the [Model class](#), the base class of all other models in the system, and contains an instance of the scheduler and necessary functions.
+#### Simulation Structure
+Agents in Python ACT-R are represented by the [Model class](#), the base class of all other models in the system, and contains an instance of the scheduler and necessary functions required to run in a simulation as an agent.
 
-A simulation using Python ACT-R runs by calling the run command of an agent. The agent being run acts as the environment which all other agents run within and can interact in.
+A simulation using Python ACT-R runs by calling the run command of an agent. The agent being run acts as the environment which all other agents run within and can interact in. That being said, running a simulation begins when an agent is run. The agent run is the environment while all the other agent in the environment, the 'run' agent, are a part of that simulation.
 
-Representations of a real life object, such as a tree can be represented as an agent within the environment. It is possible to also represent a tree as a piece of information stored within an already existing agent as a [buffer](#). The main difference is a tree represented as an individual agent is more realistic and can interact with other agents in the system, while the later can not directly do so and only really exists as a piece of information in an agent.
+Both goal driven autonomous and non goal driven agents are represent as being Model class instances. Representations of a real life object, such as a tree can be represented as an "agent" within the environment as a Model class instance. It is possible to also represent a tree as a piece of information stored within an already existing agent as a [buffer](#). The main difference is a tree represented as an individual agent by being an instance of the Model class can interact with other agents in the system, while the later can not directly do so and exists as a piece of information in an agent.
 
-As an agent or as information within an agent entities in a Python ACT-R simulation are represented through agents. Even the environment is an agent as it is a Model class instance.
+As an agent or as information within an agent entities in a Python ACT-R simulation are mainly represented through Model instances in the environment. Even the environment is a Model class instance.
 
 #### The Environment
 The environment is a class which the user writes. It inherits from the Model class and is used to run a simulation. The environment class is where you can add all of the objects needed in a simulation as class attributes in either the class declaration or using the "." operator with an environment instance. The attributes added must be a Model class or one of the other Model classes in the ccm library.
@@ -61,6 +61,8 @@ An empty environment can also be created using *pass* to be populated with agent
   env = Environment()
   ```
 Note that the class name for the environment does not need to be a specific name. You may name your environment 'Park' if your simulation is simulating an agent in a park, allowing for good program readability.
+
+Putting something in the environment is done by adding it as an attribute of the environment, or by being an attribute of something already in the environment.
 
 #### Running the Environment
 A simulation starts when the environment is run using its run() command. When the environment is run events can occur and productions can fire.
