@@ -3,10 +3,11 @@
 This page provides instruction on how to install Python ACT-R for Python 3.
 
 ## Prerequisites
-* First, Python 3 is required. The download can be found [here](https://www.python.org/downloads/) to install python 3 is you don't already have it. For instructions on how to install it see [this](https://realpython.com/installing-python/) link.
+* First, Python 3 is required. The download can be found [here](https://www.python.org/downloads/). For instructions on how to install it see [this](https://realpython.com/installing-python/) link.
 
-* Next, make sure you download the Python ACT-R files from GitHub - you can find them [here](https://github.com/sterlingsomers/pythonACTR3).
+* Next, make sure you download the Python ACT-R files from GitHub - you can find them [here](https://github.com/sterlingsomers/pythonACTR3). Keep track of where you installed the file!
 
+***
 ## Installing Python ACT-R
 
 Python ACT-R is installed as a Python package and can be installed in two ways. The first method of installation is to install it locally using a Python package manager called pip. The second method is to locate where python keeps its site-packages and put a copy of Python ACT-R there.
@@ -15,7 +16,6 @@ The first method is easiest if you are comfortable with using (or learning) how 
 
 The second method is easiest if you prefer not to use the terminal. Experience navigating files or directories is assumed.
 
-***
 ### Method 1
 1. First step
 ```
