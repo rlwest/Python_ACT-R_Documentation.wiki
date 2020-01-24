@@ -54,7 +54,7 @@ Productions are constructed from methods. The code executed by
 a production is from the method, and the conditions required
 for the production to fire are determined by the methods's
 parameter defaults. Productions are meant to be fired by a ProductionSystem
-class instance (and thus any model which inherits from a ProductionSystem).
+class instance (and thus any model which inherits from a [ProductionSystem](ProductionSystem.md)).
 
 ##### Arguments
 ```
