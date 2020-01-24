@@ -1,5 +1,3 @@
-# Installation
-
 This page provides instruction on how to install Python ACT-R for Python 3.
 
 ## Prerequisites
