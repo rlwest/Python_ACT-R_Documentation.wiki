@@ -23,10 +23,12 @@ The second method is easiest if you prefer not to use the terminal. Experience n
 ```
 >>> cd C:\Users\Eli\Downloads\pythonACTR3-master\pythonACTR3-master
 ```
+
 4. In the terminal use the following pip command:
 ```
 >>> pip install ccm
 ```
+
 5. Check to see if the install was successful by importing ccm into python buy running the commands below:
 ```
 >>> python
