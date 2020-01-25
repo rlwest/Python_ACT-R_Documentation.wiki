@@ -15,15 +15,28 @@ The first method is easiest if you are comfortable with using (or learning) how 
 The second method is easiest if you prefer not to use the terminal. Experience navigating files or directories is assumed.
 
 ### Method 1
-1. First step
+1. Travel to where you downloaded python ACT-R (See the [Prerequisites](#Prerequisites) section for the download link), and unzip the file.
+
+2. Open the unzipped folder and navigate to the folder containing README.md. Download and save the setup.py file found [here](https://github.com/rlwest/Python_ACT-R_Documentation/blob/master/SetupFiles/setup.py) (right click and save link as...), in the folder with the README file.
+
+3. Open the terminal window and navigate to the folder in the previous step. Jump [here](#Terminal/Command-line-Tutorials) for instructions on how to open and navigate through the terminal window. Bellow is an example of a command to navigate to a file in a terminal:
 ```
+>>> cd C:\Users\Eli\Downloads\pythonACTR3-master\pythonACTR3-master
 ```
-2. Next step
+4. In the terminal use the following pip command:
 ```
+>>> pip install ccm
 ```
-3. Another step
+5. Check to see if the install was successful by importing ccm into python buy running the commands below:
 ```
+>>> python
+Python 3.8.1 (tags/v3.8.1:1b293b6, Dec 18 2019, 23:11:46) [MSC v.1916 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import ccm
+>>>
 ```
+If all went well there will be no error message when you import the ccm library, as in the output above.
+
 ***
 ### Method 2
 1. First step
