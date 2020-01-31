@@ -7,7 +7,7 @@ This page acts as the main page to the Python ACT-R documentation wiki. Here are
 
 ###### Documentation Sections
 * [Installation]()
-* [Getting Started]()
+* Getting Started
   * CCM Suite overview
   * Basic functionality
   * Introduction to running simulations
