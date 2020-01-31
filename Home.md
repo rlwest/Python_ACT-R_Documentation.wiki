@@ -8,20 +8,20 @@ This page acts as the main page to the Python ACT-R documentation wiki. Here are
 ###### Documentation Sections
 * [Installation]()
 * [Getting Started]()
-  * [CCM Suite overview](#)
-  * [Basic functionality](#)
-  * [Introduction to running simulations](#)
+  * CCM Suite overview
+  * Basic functionality
+  * Introduction to running simulations
   * [Tutorials](https://github.com/rlwest/Python_ACT-R_Tutorials/wiki)
-* [User Guide]()
-  * [Setting up environments]()
-  * [Structure and making of Models]()
-  * [Designing Productions]()
-  * [Modules]()
-  * [Memory retrieval]()
-  * [Collecting data]()
-  * [Statistical analysis]()
-* [API Reference]()
+* User Guide
+  * Setting up environments
+  * Structure and making of Models
+  * Designing Productions
+  * Modules
+  * Memory retrieval
+  * Collecting data
+  * Statistical analysis
+* API Reference
   * [Production](https://github.com/rlwest/Python_ACT-R_Documentation/wiki/Productions#production-class)
-  * [Production System]()
-  * [Model]()
-  * [ACT_R]()
+  * Production System
+  * Model
+  * ACT_R
