@@ -1,7 +1,7 @@
 This page provides instruction on how to install Python ACT-R for Python 3.
 
 ## Prerequisites
-* First, Python 3 is required. The download can be found [here](https://www.python.org/downloads/). For instructions on how to install it see [this](https://realpython.com/installing-python/) link.
+* First, Python 3 is required. The download can be found [here](https://www.python.org/downloads/). For instructions on how to install it see [this](https://realpython.com/installing-python/) link. You may install any version of python 3 (python 3.x).
 
 * Next, make sure you download the Python ACT-R files from GitHub - you can find them [here](https://github.com/sterlingsomers/pythonACTR3). Keep track of where you installed the file!
 
@@ -19,17 +19,17 @@ The second method is easiest if you prefer not to use the terminal. Experience n
 
 2. Open the unzipped folder and navigate to the folder containing README.md. Download and save the setup.py file found [here](https://github.com/rlwest/Python_ACT-R_Documentation/blob/master/SetupFiles/setup.py) (right click and save link as...), in the folder with the README file.
 
-3. Open the terminal window and navigate to the folder in the previous step. Jump [here](#Terminal/Command-line-Tutorials) for instructions on how to open and navigate through the terminal window. Bellow is an example of a command to navigate to a file in a terminal:
+3. Open the terminal window and navigate to the folder in the previous step. If you don't know how to, jump [here](#Terminal/Command-line-Tutorials) for instructions on how to open and navigate through the terminal window. Bellow is an example of a command to navigate to a file in a terminal:
 ```
 >>> cd C:\Users\Eli\Downloads\pythonACTR3-master\pythonACTR3-master
 ```
 
-4. In the terminal use the following pip command:
+4. In the terminal use the following command:
 ```
->>> pip install ccm
+>>> python setup.py install
 ```
 
-5. Check to see if the install was successful by importing ccm into python buy running the commands below:
+5. Open a new terminal window. From there open python, and check to see if the install was successful by importing ccm into python buy running the commands below:
 ```
 >>> python
 Python 3.8.1 (tags/v3.8.1:1b293b6, Dec 18 2019, 23:11:46) [MSC v.1916 64 bit (AMD64)] on win32
@@ -37,19 +37,25 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> import ccm
 >>>
 ```
-If all went well there will be no error message when you import the ccm library, as in the output above.
+If all went well there will be no error message when you import the ccm library, as in the output above. This means you've successfully installed Python ACT-R and you can use it by importing ccm in any Python 3 project.
 
 ***
 ### Method 2
-1. First step
+
+For this method you want to first locate where you installed your version of Python 3.x.
+
+1. Travel to where you downloaded python ACT-R (See the [Prerequisites](#Prerequisites) section for the download link), and unzip the file.
+
+2. Open the unzipped file and travel to where the ccm folder is located, but don't travel into this folder. Now, right click on the ccm folder and copy it.
+
+3. Travel to where you have Python 3.x installed. Now open the folder that contains site packages (Python3.x/Lib/site-packages) and paste ccm inside the site-packages directory.
+
+4. Open Idle (the shell) and import ccm:
 ```
+>>> import ccm
+>>>
 ```
-2. Next step
-```
-```
-3. Another step
-```
-```
+If all went well there will be no error message when you import the ccm library, as in the output above. This means you've successfully installed Python ACT-R and you can use it by importing ccm in any Python 3 project.
 
 ***
 ### Resources
