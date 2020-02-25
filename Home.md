@@ -6,7 +6,7 @@ Welcome to the Python_ACT-R_Documentation wiki!
 This page acts as the main page to the Python ACT-R documentation wiki. Here are links to get you started or point you to API documentation.
 
 ###### Documentation Sections
-* [Installation]()
+* [Installation](https://github.com/rlwest/Python_ACT-R_Documentation/wiki/Installation)
 * Getting Started
   * CCM Suite overview
   * Basic functionality
