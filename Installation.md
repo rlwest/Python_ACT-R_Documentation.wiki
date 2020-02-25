@@ -3,7 +3,7 @@ This page provides instruction on how to install Python ACT-R for Python 3.
 ## Prerequisites
 * First, Python 3 is required. The download can be found [here](https://www.python.org/downloads/). For instructions on how to install it see [this](https://realpython.com/installing-python/) link. You may install any version of python 3 (python 3.x).
 
-* Next, make sure you download the Python ACT-R files from GitHub - you can find them [here](https://github.com/sterlingsomers/pythonACTR3). Keep track of where you installed the file!
+* Next, make sure you download the Python ACT-R files from GitHub - you can find them [here](https://github.com/CarletonCognitiveModelingLab/CCMSuite3). Keep track of where you installed the file!
 
 ***
 ## Installing Python ACT-R
